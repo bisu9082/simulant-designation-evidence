@@ -8,7 +8,7 @@
 \providecommand*\mcitethebibliography{\thebibliography}
 \csname @ifundefined\endcsname{endmcitethebibliography}
   {\let\endmcitethebibliography\endthebibliography}{}
-\begin{mcitethebibliography}{48}
+\begin{mcitethebibliography}{63}
 \providecommand*\natexlab[1]{#1}
 \providecommand*\mciteSetBstSublistMode[1]{}
 \providecommand*\mciteSetBstMaxWidthForm[2]{}
@@ -276,6 +276,67 @@ Jang,~Y.; Kim,~J.; Lee,~D.-H.; Yoo,~J.; Park,~J.; Kang,~K. Hybrid {QSAR}
 \mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
 {\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
 \EndOfBibitem
+\bibitem[{U.S. Environmental Protection Agency}(2018)]{epaaegl2018}
+{U.S. Environmental Protection Agency} {Compiled AEGL Values, 27 July 2018}.
+  \url{https://www.epa.gov/sites/default/files/2018-08/documents/compiled_aegls_update_27jul2018.pdf},
+  2018; Accessed 2026-10-09\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Sheridan \latin{et~al.}(2004)Sheridan, Feuston, Maiorov, and
+  Kearsley]{sheridan2004}
+Sheridan,~R.~P.; Feuston,~B.~P.; Maiorov,~V.~N.; Kearsley,~S.~K. Similarity to
+  Molecules in the Training Set Is a Good Discriminator for Prediction Accuracy
+  in {QSAR}. \emph{Journal of Chemical Information and Computer Sciences}
+  \textbf{2004}, \emph{44}, 1912--1928\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Netzeva \latin{et~al.}(2005)Netzeva, Worth, Aldenberg, Benigni,
+  Cronin, Gramatica, Jaworska, Kahn, Klopman, Marchant, Myatt,
+  Nikolova-Jeliazkova, Patlewicz, Perkins, Roberts, Schultz, Stanton, Sandt,
+  Tong, Veith, and Yang]{netzeva2005}
+Netzeva,~T.~I. \latin{et~al.}  Current Status of Methods for Defining the
+  Applicability Domain of (Quantitative) Structure-Activity Relationships.
+  \emph{Alternatives to Laboratory Animals} \textbf{2005}, \emph{33},
+  155--173\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Roy \latin{et~al.}(2015)Roy, Kar, and Ambure]{roy2015}
+Roy,~K.; Kar,~S.; Ambure,~P. On a simple approach for determining applicability
+  domain of {QSAR} models. \emph{Chemometrics and Intelligent Laboratory
+  Systems} \textbf{2015}, \emph{145}, 22--29\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Kang \latin{et~al.}(2026)Kang, Lee, Kim, and Yoo]{dbpcarto}
+Kang,~K.; Lee,~D.-H.; Kim,~J.; Yoo,~J. Condition-dependent risk cartography of
+  brominated disinfection by-products in seawater desalination. \emph{Journal
+  of Environmental Chemical Engineering} \textbf{2026}, \emph{14}, 125179\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Gramatica(2007)]{gramatica2007}
+Gramatica,~P. Principles of {QSAR} models validation: internal and external.
+  \emph{QSAR \& Combinatorial Science} \textbf{2007}, \emph{26}, 694--701\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Tropsha(2010)]{tropsha2010}
+Tropsha,~A. Best Practices for {QSAR} Model Development, Validation, and
+  Exploitation. \emph{Molecular Informatics} \textbf{2010}, \emph{29},
+  476--488\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
 \bibitem[Lee \latin{et~al.}(2011)Lee, Kim, Lee, Jung, Hwang, Ragupathy, Lee,
   Lee, and Kim]{lee2011sno2}
 Lee,~S.~C.; Kim,~S.~Y.; Lee,~W.~S.; Jung,~S.~Y.; Hwang,~B.~W.; Ragupathy,~D.;
@@ -370,6 +431,39 @@ Ehlert,~S.; Stahn,~M.; Spicher,~S.; Grimme,~S. Robust and Efficient Implicit
 \mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
 {\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
 \EndOfBibitem
+\bibitem[Luo \latin{et~al.}(2001)Luo, Cui, and Rigg]{luo2001}
+Luo,~M.~R.; Cui,~G.; Rigg,~B. The development of the {CIE} 2000
+  colour-difference formula: {CIEDE2000}. \emph{Color Research \& Application}
+  \textbf{2001}, \emph{26}, 340--350\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Efron and Tibshirani(1986)Efron, and Tibshirani]{efron1986}
+Efron,~B.; Tibshirani,~R. Bootstrap Methods for Standard Errors, Confidence
+  Intervals, and Other Measures of Statistical Accuracy. \emph{Statistical
+  Science} \textbf{1986}, \emph{1}\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Kim \latin{et~al.}(2026)Kim, Kang, and Yoo]{kim2026tas2r}
+Kim,~J.; Kang,~K.; Yoo,~J. Benchmarking {TAS2R} Subtype-Selectivity Prediction
+  under Scaffold-Aware Evaluation: A Controlled Analysis of Receptor
+  Representations. \emph{Journal of Chemical Information and Modeling}
+  \textbf{2026}, \emph{66}, 13570--13585\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Mantel(1967)]{mantel1967}
+Mantel,~N. The Detection of Disease Clustering and a Generalized Regression
+  Approach. \emph{Cancer Research} \textbf{1967}, \emph{27}, 209--220, PMID:
+  6018555\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
 \bibitem[Harris \latin{et~al.}(2020)Harris, Millman, Walt, Gommers, Virtanen,
   Cournapeau, Wieser, Taylor, Berg, Smith, Kern, Picus, Hoyer, Kerkwijk, Brett,
   Haldane, R{\'i}o, Wiebe, Peterson, G{\'e}rard-Marchant, Sheppard, Reddy,
@@ -459,6 +553,45 @@ Sun,~Q. \latin{et~al.}  Recent developments in the {PySCF} program package.
 {US Army Test and Evaluation Command} \emph{Test Operations Procedure (TOP)
   08-2-188 CN1: Chemical Point Detector Vapor Testing}; 2019; Approved for
   public release; Defense Technical Information Center AD1072837\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Benjamini and Hochberg(1995)Benjamini, and Hochberg]{benjamini1995}
+Benjamini,~Y.; Hochberg,~Y. Controlling the False Discovery Rate: A Practical
+  and Powerful Approach to Multiple Testing. \emph{Journal of the Royal
+  Statistical Society: Series B (Methodological)} \textbf{1995}, \emph{57},
+  289--300\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Varsou \latin{et~al.}(2021)Varsou, Koutroumpa, and
+  Sarimveis]{varsou2021}
+Varsou,~D.-D.; Koutroumpa,~N.-M.; Sarimveis,~H. Automated Grouping of
+  Nanomaterials and Read-Across Prediction of Their Adverse Effects Based on
+  Mathematical Optimization. \emph{Journal of Chemical Information and
+  Modeling} \textbf{2021}, \emph{61}, 2766--2779\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Nursyafi \latin{et~al.}(2026)Nursyafi, Pramudito, Fuadah, Izza,
+  Fauzan, and Lim]{nursyafi2026}
+Nursyafi,~F.~S.; Pramudito,~M.~A.; Fuadah,~Y.~N.; Izza,~R.~N.; Fauzan,~A.~L.;
+  Lim,~K.~M. {ToxCML}: A Hybrid {mfCoQ-RASAR}-Based Platform Integrating
+  Consensus {QSAR} and Read-Across for Comprehensive Multi-End Point Toxicity
+  Assessment. \emph{Journal of Chemical Information and Modeling}
+  \textbf{2026}, \emph{66}, 4538--4575\relax
+\mciteBstWouldAddEndPuncttrue
+\mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
+{\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax
+\EndOfBibitem
+\bibitem[Lowe and Williams(2021)Lowe, and Williams]{lowe2021}
+Lowe,~C.~N.; Williams,~A.~J. Enabling High-Throughput Searches for Multiple
+  Chemical Data Using the {U.S.-EPA} {CompTox} Chemicals Dashboard.
+  \emph{Journal of Chemical Information and Modeling} \textbf{2021}, \emph{61},
+  565--570\relax
 \mciteBstWouldAddEndPuncttrue
 \mciteSetBstMidEndSepPunct{\mcitedefaultmidpunct}
 {\mcitedefaultendpunct}{\mcitedefaultseppunct}\relax

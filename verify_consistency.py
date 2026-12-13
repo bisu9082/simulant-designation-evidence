@@ -591,11 +591,14 @@ def _label_scope_guards():
     # 교신저자 주소 하나만 통과시킨다. 본인 아닌 분들 정보라 수치 오류와
     # 같은 급으로 두지 않는다.
     #
-    # 2026-11-20. Ku 지시로 Jin Yoo 가 공동교신이 됐다 (5·6 공동교신).
-    # 투고본에 실리는 주소가 둘이 되었으므로 목록에 추가한다. 이 목록은
-    # '본문에 \email 로 실리는 주소' 와 같아야 한다 — 아래 검사가 그
-    # 일치를 확인하므로, 저자 블록만 고치고 여기를 잊으면 멈춘다.
-    _ALLOWED_MAIL = ('yjjangchem@korea.kr', 'tysonyj@snu.ac.kr')
+    # 2026-12-13. Ku 지시로 저자 순서를 바꾸고 교신을 Ku 단독으로 돌렸다
+    # (Jin Yoo 1 · Yoon Jeong Jang 2 · Jeongyun Kim 3 · Miae Kim 4 ·
+    # Doo-Hee Lee 5 · Ku Kang 6, 교신). 투고본에 실리는 주소가 하나다.
+    # 종전 공동교신 주소 둘은 이제 '교신저자 아닌 연락처' 이므로
+    # archive/acs_v1 에서도 지웠다. 이 목록은 '본문에 \email 로 실리는
+    # 주소' 와 같아야 한다 — 아래 검사가 그 일치를 확인하므로, 저자 블록만
+    # 고치고 여기를 잊으면 멈춘다.
+    _ALLOWED_MAIL = ('bisu9082@gmail.com',)
     # 목록과 저자 블록의 대조. 둘 중 하나만 고치는 것을 막는다.
     try:
         _mt = open('paper/main.tex', encoding='utf-8').read()
@@ -3960,33 +3963,39 @@ CHECKS = [
     ('twolabel_bh_q',
      [r'tests moves from [\d.]+ to ([\d.]+)\. Classing',
       r'value from [\d.]+ to ([\d.]+)\. The acetonitrile'], 0.0005),
-    ('abs_twolabel_bh_q',
-     [r'becomes ([\d.]+) or [\d.]+ depending on how many\.'], 0.0005),
     ('concl_twolabel_bh_q',
      [r'from a corrected ([\d.]+) to [\d.]+ on one panel'], 0.0005),
-    ('abs_bh_q35',
-     [r'moves the answer both ways:\s*\n?([\d.]+)\s*\n?becomes'], 0.0005),
     ('mt_bh_q35_fam',
      [r'tests moves from ([\d.]+) to [\d.]+\. Classing'], 0.0005),
     ('mt_bh_q35_acet',
      [r'panel moves ([\d.]+) to\s*\n?[\d.]+\s*\(\\texttt'], 0.0005),
     ('supp_bh_q35_fam',
      [r'value from ([\d.]+) to [\d.]+\. The acetonitrile'], 0.0005),
-    ('abs_pf_bh18',
-     [r'becomes [\d.]+ or ([\d.]+) depending on how many\.'], 0.000005),
+    # 2026-12-13 (JCIM 4문장 초록). 아래 다섯 개 초록 전용 키를 삭제했다:
+    #   abs_twolabel_bh_q (0.745) · abs_bh_q35 (0.630) · abs_pf_bh18 (0.00075)
+    #   abs_vol_p_md (0.0206) · abs_volniosh_plus3 (0.132)
+    # 사유. JCIM 은 'An abstract of 3-4 sentences' 를 요구하고, 그 분량에서
+    # 초록이 들고 갈 수 있는 수치는 역전쌍 0.028 -> 0.360 둘뿐이다. 다섯 값은
+    # 초록에서 사라졌으므로 '초록이라는 자리' 의 검사도 함께 사라진다. 다섯
+    # 값 전부가 본문 자리(twolabel_bh_q · concl_twolabel_bh_q · bh_q35 계열 ·
+    # pf_bh18 · concl_pf_bh18 · vol_p_md_res · volniosh_p_plus3)에서 계속
+    # 검사되는 것을 삭제 전에 기계로 확인했다. 위치형 래칫은 38 불변.
+    #
+    # 되돌릴 때. 이 다섯 값 중 하나라도 초록으로 복귀하면 그 자리의 전용 키를
+    # 다시 신설해야 한다. 본문 키가 어딘가에서 맞으면 (B) 검사는 키 단위로
+    # 통과해 버리므로, 초록 쪽 문장은 무검사인 채 늙는다. 그것이 2026-11-16 에
+    # 이 전용 키들을 만든 이유이고 (커밋 f4e4c86: '개정이 초록에 도달하지
+    # 않았던 것'), 이 저장소가 세 번 당한 '꺼진 검사' 경로다.
     # 2026-11-16 (P2 2차). 초록의 나머지 네 수치. 주입시험에서 0.028·0.360·
     # 0.0206 세 자리가 전부 통과했다 — 어법이 본문과 달라 (B) 검사가 본문
     # 쪽에서 먼저 맞고 끝났다. 초록은 이 원고가 반복해서 놓친 구역이다
     # (커밋 f4e4c86 메시지: '개정이 초록에 도달하지 않았던 것').
     ('abs_p28_struct',
      [r'nominal structural \$p\$ of ([\d.]+) that no'], 0.0005),
+    # 2026-12-13 (JCIM 4문장 초록). 초록이 '...leaves significant.' 에서
+    # 끊기고 다음 문장이 'Readmitting ... takes it to 0.360' 로 받는다.
     ('abs_niosh_p28_plus',
-     [r'and rises to ([\d.]+), with no match'], 0.0005),
-    ('abs_vol_p_md',
-     [r'registered correction\s*\n?\(\$p = ([\d.]+)\$, smaller panel'],
-     0.0000005),
-    ('abs_volniosh_plus3',
-     [r'the three measured ones moves it to ([\d.]+) and reverses'], 0.0005),
+     [r'takes it to ([\d.]+), with no\s*\n?match'], 0.0005),
     # 2026-11-18 (C 항목). 충실도 축 방법오차·공간 민감도. 본문 두 자리,
     # SI 열한 자리. 이 축은 서술자 거리를 유일하게 건설적으로 쓰는 자리인데
     # 종전에는 방법오차도 공간 민감도도 통과하지 않았다.
@@ -4986,7 +4995,6 @@ def main():
                            ('toc_pf_bh18', 'pf_bh18'),
                            ('abs_p28_struct', 'p28_struct'),
                            ('abs_niosh_p28_plus', 'niosh_p28_plus'),
-                           ('abs_vol_p_md', 'vol_p_md'),
                            ('vol_p_md_res', 'vol_p_md'),
                            ('vol_p_md_weak', 'vol_p_md'),
                            ('vol_p_md_cov', 'vol_p_md'),
@@ -4995,14 +5003,10 @@ def main():
                            ('concl_bh_q28', 'bh_q28'),
                            ('h1q_nonempty_tab', 'h1q_nonempty'),
                            ('h1q_nonempty_cap', 'h1q_nonempty'),
-                           ('abs_volniosh_plus3', 'volniosh_p_plus3'),
-                           ('abs_twolabel_bh_q', 'twolabel_bh_q'),
                            ('concl_twolabel_bh_q', 'twolabel_bh_q'),
-                           ('abs_bh_q35', 'bh_q35'),
                            ('mt_bh_q35_fam', 'bh_q35'),
                            ('mt_bh_q35_acet', 'bh_q35'),
                            ('supp_bh_q35_fam', 'bh_q35'),
-                           ('abs_pf_bh18', 'pf_bh18'),
                            ('concl_pf_bh18', 'pf_bh18'),
                            ('bh_q35_concl', 'bh_q35'),
                            ('cl_dmmp_ga', 'dmmp_ga_uv'),
@@ -5473,16 +5477,23 @@ def main():
     # 않았다. 태그처럼 보이는 것은 전부 잡고, 투고 예치 태그가 아니면
     # 실패시킨다.
     _src = open(TEX).read()
-    _tagm = _r3.search(r'\\texttt\{(acs-submission-[\w-]+)\}', _src)
+    # 2026-12-13 (Ku 지시). 예치 태그 접두사를 acs-submission- 에서
+    # simulant-deposit- 으로 바꾼다. 이 원고는 NC -> ACS Central Science ->
+    # ACS Sensors -> Analytical Chemistry -> JCIM 으로 재타깃을 반복했고,
+    # 출판사 이름을 박은 예치 태그는 재타깃마다 낡는다. 예치물은 원고가
+    # 어느 저널로 가든 같은 산출물이므로 이름도 저널에 중립이어야 한다.
+    # 버전형(v2.0 등)으로 가지 않는 이유: 아래 거부 분기의 존재 이유가
+    # v1.0 을 막는 것인데, 버전 패턴을 허용하면 그 방어가 사라진다.
+    _tagm = _r3.search(r'\\texttt\{(simulant-deposit-[\w-]+)\}', _src)
     _other = [m.group(1) for m in
               _r3.finditer(r'tagged release \\texttt\{([\w.\-]+)\}', _src)
-              if not m.group(1).startswith('acs-submission-')]
+              if not m.group(1).startswith('simulant-deposit-')]
     if _other:
         fails.append(
             '원고가 투고 예치 태그가 아닌 태그를 가리킨다 (검사 A-tag): '
             + ', '.join(sorted(set(_other)))
             + ' — 그 태그는 이 원고의 산출물을 담지 않는다. Data '
-              'Availability 를 acs-submission-* 로 바꿀 것')
+              'Availability 를 simulant-deposit-* 로 바꿀 것')
     if not _tagm:
         # 2026-11-10 (게이트 3차). 종전에는 경고만 찍고 PASS 를 냈다.
         # 그래서 '예치물이 원고를 재현하지 못한다' 는 상태가 검사기 통과와
@@ -5490,7 +5501,7 @@ def main():
         # 파일 19개가 없고 panel28 구조공간 mean_diff 부호가 반대다.
         # 예치 태그 없이 투고 가능한 상태로 두지 않는다.
         fails.append('원고가 예치 태그를 적지 않는다 (검사 A-tag): 투고 '
-                     '직전에 acs-submission-<날짜> 태그를 만들어 푸시하고 '
+                     '직전에 simulant-deposit-<날짜> 태그를 만들어 푸시하고 '
                      'Data Availability 에 적을 것')
     if _tagm:
         _tag = _tagm.group(1)
@@ -5916,7 +5927,14 @@ def main():
                if isinstance(v, (int, float)) and abs(float(v)) >= 1000
                and k not in _exact_ok}
     near = []
-    for m in re.finditer(r'(?<![\d.])(\d[\d,]*(?:\\,\d{3})*(?:\.\d+)?)', body):
+    # 2026-12-13. 룩비하인드에 영문자를 넣는다. 종전 (?<![\d.]) 은 글자에
+    # 붙은 숫자를 수치로 읽었고, 저장소 URL 의 'bisu9082' 가 본문 단어수
+    # len_body 9,090 과 0.088% 차이라는 이유로 근사 불일치로 잡혔다. 식별자에
+    # 붙은 숫자는 양이 아니다. anchor_audit.py 의 NUMTOK 은 이미
+    # (?<![\d.A-Za-z\\]) 로 같은 것을 제외하고 있었다 — 두 스캐너가 어긋나
+    # 있었던 것이고, 여기를 그쪽에 맞춘다.
+    for m in re.finditer(
+            r'(?<![\d.A-Za-z])(\d[\d,]*(?:\\,\d{3})*(?:\.\d+)?)', body):
         try:
             v = tonum(m.group(1))
         except ValueError:

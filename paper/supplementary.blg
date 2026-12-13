@@ -5,44 +5,44 @@ The style file: achemso.bst
 Reallocated singl_function (elt_size=4) to 100 items from 50.
 Database file #1: refs.bib
 achemso 2024-01-30 v3.13g
-You've used 65 entries,
+You've used 66 entries,
             2538 wiz_defined-function locations,
-            1199 strings with 25024 characters,
-and the built_in function-call counts, 24892 in all, are:
-= -- 1857
-> -- 1804
+            1206 strings with 25195 characters,
+and the built_in function-call counts, 25244 in all, are:
+= -- 1888
+> -- 1822
 < -- 34
-+ -- 668
-- -- 603
-* -- 2754
-:= -- 3391
-add.period$ -- 121
-call.type$ -- 65
++ -- 675
+- -- 609
+* -- 2793
+:= -- 3438
+add.period$ -- 123
+call.type$ -- 66
 change.case$ -- 0
 chr.to.int$ -- 0
-cite$ -- 65
-duplicate$ -- 1203
-empty$ -- 1572
-format.name$ -- 693
-if$ -- 4750
+cite$ -- 66
+duplicate$ -- 1222
+empty$ -- 1597
+format.name$ -- 700
+if$ -- 4818
 int.to.chr$ -- 0
 int.to.str$ -- 1
 missing$ -- 0
-newline$ -- 418
-num.names$ -- 195
-pop$ -- 123
+newline$ -- 424
+num.names$ -- 198
+pop$ -- 125
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 62
+skip$ -- 63
 stack$ -- 0
-substring$ -- 1245
-swap$ -- 1610
-text.length$ -- 132
+substring$ -- 1269
+swap$ -- 1629
+text.length$ -- 134
 text.prefix$ -- 0
 top$ -- 1
-type$ -- 446
+type$ -- 453
 warning$ -- 0
-while$ -- 226
+while$ -- 230
 width$ -- 0
-write$ -- 852
+write$ -- 865

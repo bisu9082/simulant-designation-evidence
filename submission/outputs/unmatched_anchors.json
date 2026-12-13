@@ -298,13 +298,13 @@
   },
   {
    "key": "len_pages",
-   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 10.49)",
+   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 11.8)",
    "exempt": true,
    "reason": "분량 수치 JHM 커버레터 미수록"
   },
   {
    "key": "len_body",
-   "line": "len_body: 본문에서 문맥을 찾지 못함 (값 8171)",
+   "line": "len_body: 본문에서 문맥을 찾지 못함 (값 9153)",
    "exempt": true,
    "reason": "커버레터가 총계와 면수만 적는다 — len_text_words 로 대조"
   },
@@ -484,7 +484,7 @@
   },
   {
    "key": "len_pages",
-   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 10.49)",
+   "line": "len_pages: 본문에서 문맥을 찾지 못함 (값 11.8)",
    "exempt": true,
    "reason": "분량 수치 JHM 커버레터 미수록"
   },

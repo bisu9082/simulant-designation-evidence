@@ -1,5 +1,4 @@
 This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex)
- restricted \write18 enabled.
 entering extended mode
 (./supplementary.tex
 LaTeX2e <2023-11-01> patch level 1
@@ -23,7 +22,8 @@ For additional information on amsmath, use the `?' option.
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphicx.sty
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/graphics.sty
 (/usr/share/texlive/texmf-dist/tex/latex/graphics/trig.sty)
-(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg)
+(/etc/texmf/tex/latex/sandbox/graphics.cfg
+(/usr/share/texlive/texmf-dist/tex/latex/graphics-cfg/graphics.cfg))
 (/usr/share/texlive/texmf-dist/tex/latex/graphics-def/pdftex.def)))
 (/usr/share/texlive/texmf-dist/tex/latex/booktabs/booktabs.sty)
 (/usr/share/texlive/texmf-dist/tex/latex/tools/longtable.sty)
@@ -72,79 +72,80 @@ For additional information on amsmath, use the `?' option.
 nts/map/pdftex/updmap/pdftex.map}{/usr/share/texlive/texmf-dist/fonts/enc/dvips
 /base/8r.enc}]
 
-Package hyperref Warning: Suppressing link with empty target on input line 209.
+Package hyperref Warning: Suppressing link with empty target on input line 206.
 
 
 [2] [3]
 
-Package hyperref Warning: Suppressing link with empty target on input line 257.
+Package hyperref Warning: Suppressing link with empty target on input line 254.
 
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 284.
+Package hyperref Warning: Suppressing link with empty target on input line 281.
 
 
 [4] [5]
 
-Package hyperref Warning: Suppressing link with empty target on input line 422.
+Package hyperref Warning: Suppressing link with empty target on input line 415.
 
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 485.
+Package hyperref Warning: Suppressing link with empty target on input line 478.
 
 
 [6] [7]
 
-Package hyperref Warning: Suppressing link with empty target on input line 616.
+Package hyperref Warning: Suppressing link with empty target on input line 608.
 
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 622.
+Package hyperref Warning: Suppressing link with empty target on input line 614.
 
 
 [8]
 
-Package hyperref Warning: Suppressing link with empty target on input line 688.
+Package hyperref Warning: Suppressing link with empty target on input line 680.
 
 
-[9] [10] (./tab_sparse.tex) [11]
+[9] [10] (./tab_sparse.tex)
 
-Package hyperref Warning: Suppressing link with empty target on input line 866.
-
-
-
-Package hyperref Warning: Suppressing link with empty target on input line 888.
+Package hyperref Warning: Suppressing link with empty target on input line 858.
 
 
+[11]
 
-Package hyperref Warning: Suppressing link with empty target on input line 889.
+Package hyperref Warning: Suppressing link with empty target on input line 880.
 
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 907.
+Package hyperref Warning: Suppressing link with empty target on input line 881.
+
+
+
+Package hyperref Warning: Suppressing link with empty target on input line 899.
 
 
 (./tab_failaudit.tex) [12] [13]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1003
-.
+Package hyperref Warning: Suppressing link with empty target on input line 995.
+
 
 [14] [15] [16 <./Fig_spaces.png>] (./tab_dyepanel.tex) [17] [18]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1314
+Package hyperref Warning: Suppressing link with empty target on input line 1303
 .
 
-(./tab_volatility.tex) [19]
+(./tab_volatility.tex)
 
-Package hyperref Warning: Suppressing link with empty target on input line 1353
+Package hyperref Warning: Suppressing link with empty target on input line 1342
 .
 
-[20]
+[19]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1376
+Package hyperref Warning: Suppressing link with empty target on input line 1365
 .
 
-[21] (./tab_voldecomp.tex
+[20] [21] (./tab_voldecomp.tex
 Underfull \hbox (badness 2460) in paragraph at lines 5--5
 []\OT1/ptm/m/n/10.95 Table S5: []The volatil-ity axis taken apart. For each des
 -ig-na-tion size, the best set in the
@@ -159,17 +160,21 @@ on-di-tion-ing fol-low. Val-ues are in
 ) (./tab_vpairing.tex) [22] [23] (./tab_volniosh.tex) (./tab_designations.tex
 [24])
 
-Package hyperref Warning: Suppressing link with empty target on input line 1604
+Package hyperref Warning: Suppressing link with empty target on input line 1593
 .
 
 [25]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1699
+Package hyperref Warning: Suppressing link with empty target on input line 1688
 .
 
 [26]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1722
+Package hyperref Warning: Suppressing link with empty target on input line 1711
+.
+
+
+Package hyperref Warning: Suppressing link with empty target on input line 1712
 .
 
 
@@ -177,60 +182,56 @@ Package hyperref Warning: Suppressing link with empty target on input line 1723
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 1734
-.
-
-
-Package hyperref Warning: Suppressing link with empty target on input line 1740
+Package hyperref Warning: Suppressing link with empty target on input line 1729
 .
 
 [27] (/usr/share/texlive/texmf-dist/tex/latex/psnfss/omsptm.fd) [28]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1819
+Package hyperref Warning: Suppressing link with empty target on input line 1808
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 1867
+Package hyperref Warning: Suppressing link with empty target on input line 1856
 .
 
 (./tab_nioshlist.tex) (./tab_niosh.tex)
 
-Package hyperref Warning: Suppressing link with empty target on input line 1880
+Package hyperref Warning: Suppressing link with empty target on input line 1869
 .
 
 [29]
 
-Package hyperref Warning: Suppressing link with empty target on input line 1934
+Package hyperref Warning: Suppressing link with empty target on input line 1922
 .
 
 [30] [31]
 
-Package hyperref Warning: Suppressing link with empty target on input line 2026
+Package hyperref Warning: Suppressing link with empty target on input line 2013
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 2042
+Package hyperref Warning: Suppressing link with empty target on input line 2029
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 2071
+Package hyperref Warning: Suppressing link with empty target on input line 2058
 .
 
 [32]
 
-Package hyperref Warning: Suppressing link with empty target on input line 2075
+Package hyperref Warning: Suppressing link with empty target on input line 2062
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 2101
+Package hyperref Warning: Suppressing link with empty target on input line 2086
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 2106
+Package hyperref Warning: Suppressing link with empty target on input line 2091
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 2140
+Package hyperref Warning: Suppressing link with empty target on input line 2125
 .
 
 (./tab_ablation.tex
@@ -248,27 +249,27 @@ Package hyperref Warning: Suppressing link with empty target on input line 25.
 
 ) [33] (./tab_family.tex) [34] [35] [36] (./tab_blockbalance.tex) [37] [38]
 
-Package hyperref Warning: Suppressing link with empty target on input line 2489
+Package hyperref Warning: Suppressing link with empty target on input line 2474
 .
 
 [39 <./Fig_mde.png>] (./tab_plocal.tex) [40 <./Fig_plocal.png>] [41]
 (./tab_premisenull.tex)
 
-Package hyperref Warning: Suppressing link with empty target on input line 2700
+Package hyperref Warning: Suppressing link with empty target on input line 2685
 .
 
 [42]
 
-Package hyperref Warning: Suppressing link with empty target on input line 2724
+Package hyperref Warning: Suppressing link with empty target on input line 2709
 .
 
 
-Package hyperref Warning: Suppressing link with empty target on input line 2749
+Package hyperref Warning: Suppressing link with empty target on input line 2734
 .
 
 [43] [44] [45 <./Fig_toxicity.png>] (./tab_registers.tex) [46]
 
-Package hyperref Warning: Suppressing link with empty target on input line 2995
+Package hyperref Warning: Suppressing link with empty target on input line 2980
 .
 
 [47] [48] [49] [50] (./supplementary.bbl [51] [52] [53] [54]) [55] [56 <./Fig_h
@@ -292,5 +293,5 @@ onts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr8a
 .pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/shar
 e/texlive/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/share/texlive/texmf
 -dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on supplementary.pdf (56 pages, 6795188 bytes).
+Output written on supplementary.pdf (56 pages, 6795154 bytes).
 Transcript written on supplementary.log.

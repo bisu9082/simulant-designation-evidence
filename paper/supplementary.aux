@@ -27,15 +27,15 @@
 \newlabel{sec:dualuse}{{S4}{3}{Dual-use audit of every analysis in this paper}{section.4}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {S5}Which choices were not fixed in advance, and when each was made}{4}{section.5}\protected@file@percent }
 \newlabel{meth:prespec}{{S5}{4}{Which choices were not fixed in advance, and when each was made}{section.5}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {S6}Which analyses are sampled rather than enumerated}{5}{section.6}\protected@file@percent }
-\newlabel{meth:sampling}{{S6}{5}{Which analyses are sampled rather than enumerated}{section.6}{}}
-\@writefile{toc}{\contentsline {paragraph}{The consistency harness.}{5}{section*.1}\protected@file@percent }
 \citation{numpy2020}
 \citation{scipy2020}
 \citation{mckinney2010}
 \citation{matplotlib2007}
 \citation{rdkit}
 \citation{pyscf2020}
+\@writefile{toc}{\contentsline {section}{\numberline {S6}Which analyses are sampled rather than enumerated}{5}{section.6}\protected@file@percent }
+\newlabel{meth:sampling}{{S6}{5}{Which analyses are sampled rather than enumerated}{section.6}{}}
+\@writefile{toc}{\contentsline {paragraph}{The consistency harness.}{5}{section*.1}\protected@file@percent }
 \citation{rdkit}
 \citation{wildman1999}
 \citation{ertl2000}
@@ -58,13 +58,13 @@
 \@writefile{toc}{\contentsline {subsection}{\numberline {S7.1}Spaces and distances}{7}{subsection.7.1}\protected@file@percent }
 \newlabel{meth:spaces}{{S7.1}{7}{Spaces and distances}{subsection.7.1}{}}
 \@writefile{toc}{\contentsline {paragraph}{Two places where a descriptor definition gives a chemically wrong value.}{8}{section*.2}\protected@file@percent }
-\@writefile{toc}{\contentsline {subsection}{\numberline {S7.2}Descriptor-resampling sensitivity analysis}{9}{subsection.7.2}\protected@file@percent }
-\newlabel{meth:dboot}{{S7.2}{9}{Descriptor-resampling sensitivity analysis}{subsection.7.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {S7.2}Descriptor-resampling sensitivity analysis}{8}{subsection.7.2}\protected@file@percent }
+\newlabel{meth:dboot}{{S7.2}{8}{Descriptor-resampling sensitivity analysis}{subsection.7.2}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {S8}Conformer dependence of the shape descriptors}{9}{section.8}\protected@file@percent }
 \newlabel{meth:conformer}{{S8}{9}{Conformer dependence of the shape descriptors}{section.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {S9}Column order in the correlation filter}{9}{section.9}\protected@file@percent }
+\newlabel{meth:orderinvariance}{{S9}{9}{Column order in the correlation filter}{section.9}{}}
 \citation{caretref}
-\@writefile{toc}{\contentsline {section}{\numberline {S9}Column order in the correlation filter}{10}{section.9}\protected@file@percent }
-\newlabel{meth:orderinvariance}{{S9}{10}{Column order in the correlation filter}{section.9}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {S10}The shape coordinates are not independent either}{10}{section.10}\protected@file@percent }
 \newlabel{meth:shape}{{S10}{10}{The shape coordinates are not independent either}{section.10}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {S11}Sparse indicator columns and the distance they add}{11}{section.11}\protected@file@percent }
@@ -74,10 +74,10 @@
 \newlabel{tab:sparse}{{S1}{12}{Valid matches on the twenty-eight-compound panel as sparse indicator columns are removed. The threshold for a binary column is the number of compounds carrying a one. The last row removes every coordinate with five or fewer distinct values, which also removes two counts and one protected coordinate and is the least defensible of the variants. The one-sided $p$ is the merged-space exact enumeration over all $\binom {17}{3}=680$ designations}{table.1}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {S12}Which agents fail under every analyst choice we enumerated}{12}{section.12}\protected@file@percent }
 \newlabel{meth:failaudit}{{S12}{12}{Which agents fail under every analyst choice we enumerated}{section.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {S13}Lewisite purity and what depends on it}{12}{section.13}\protected@file@percent }
+\newlabel{meth:purity}{{S13}{12}{Lewisite purity and what depends on it}{section.13}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {S2}{\ignorespaces Agents with a valid simulant across the twenty-five enumerated analyst choices (three readings of the comparison set, two correlation filters, three panels, and the seven sparse-indicator encodings of Table~\ref {tab:sparse}). The threshold of 2 is held fixed.}}{13}{table.2}\protected@file@percent }
 \newlabel{tab:failaudit}{{S2}{13}{Agents with a valid simulant across the twenty-five enumerated analyst choices (three readings of the comparison set, two correlation filters, three panels, and the seven sparse-indicator encodings of Table~\ref {tab:sparse}). The threshold of 2 is held fixed}{table.2}{}}
-\@writefile{toc}{\contentsline {section}{\numberline {S13}Lewisite purity and what depends on it}{13}{section.13}\protected@file@percent }
-\newlabel{meth:purity}{{S13}{13}{Lewisite purity and what depends on it}{section.13}{}}
 \@writefile{toc}{\contentsline {section}{\numberline {S14}Density-functional check on the electrophilicity axis}{13}{section.14}\protected@file@percent }
 \newlabel{meth:dft}{{S14}{13}{Density-functional check on the electrophilicity axis}{section.14}{}}
 \citation{benjamini1995}
@@ -90,6 +90,7 @@
 \@writefile{lof}{\contentsline {figure}{\numberline {S1}{\ignorespaces The spaces the comparison is made in, and what the nominal value is worth once the choices behind it are counted. Red marks the authentic agents, blue the three incumbent simulants and orange the interferents and solvents; only agents and simulants are labelled. (a) Principal components of the structural space and (b) of the three-coordinate GFN2-xTB electronic space, both on the twenty-eight-compound panel, so that the five literature simulants do not appear in them; the leading structural component is a size axis and the leading electronic component loads the two orbital energies against the dipole moment. (c) The mean-difference statistic for 2000 random three-descriptor subspaces of the structural space, before and after ZCA whitening, with the space used here marked: its 0.028 is the 22.4th percentile of those draws, and 28.95\% of them fall below 0.05 as measured, 17.25\% after whitening. (d) Smallest adjusted value over the eighteen tests of each configuration under the six accounting schemes of Table~\ref {tab:family}; on the twenty-eight-compound panel only the scheme that fixes the statistic in advance falls below 0.05, and the fourth configuration falls below it under every scheme. Local reactivity at phosphorus and the rank of the index are in Figure~\ref {fig:plocal}.}}{16}{figure.1}\protected@file@percent }
 \newlabel{fig:spaces}{{S1}{16}{The spaces the comparison is made in, and what the nominal value is worth once the choices behind it are counted. Red marks the authentic agents, blue the three incumbent simulants and orange the interferents and solvents; only agents and simulants are labelled. (a) Principal components of the structural space and (b) of the three-coordinate GFN2-xTB electronic space, both on the twenty-eight-compound panel, so that the five literature simulants do not appear in them; the leading structural component is a size axis and the leading electronic component loads the two orbital energies against the dipole moment. (c) The mean-difference statistic for 2000 random three-descriptor subspaces of the structural space, before and after ZCA whitening, with the space used here marked: its 0.028 is the 22.4th percentile of those draws, and 28.95\% of them fall below 0.05 as measured, 17.25\% after whitening. (d) Smallest adjusted value over the eighteen tests of each configuration under the six accounting schemes of Table~\ref {tab:family}; on the twenty-eight-compound panel only the scheme that fixes the statistic in advance falls below 0.05, and the fourth configuration falls below it under every scheme. Local reactivity at phosphorus and the rank of the index are in Figure~\ref {fig:plocal}}{figure.1}{}}
 \citation{hazref,multiplexref,group3ref}
+\citation{luo2001}
 \@writefile{toc}{\contentsline {section}{\numberline {S17}Measured colorimetric array response}{17}{section.17}\protected@file@percent }
 \newlabel{meth:deltaE}{{S17}{17}{Measured colorimetric array response}{section.17}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {S3}{\ignorespaces The 29-component array, in the order the three source studies number it. Six entries marked $^{a}$ are not chromogenic dyes; $^{b}$ marks a component whose stock solvent differs between the source studies.}}{17}{table.3}\protected@file@percent }
@@ -104,10 +105,10 @@
 \@writefile{toc}{\contentsline {paragraph}{What the 0.0206 is made of.}{22}{section*.3}\protected@file@percent }
 \@writefile{lot}{\contentsline {table}{\numberline {S5}{\ignorespaces The volatility axis taken apart. For each designation size, the best set in the pool and the incumbent sets of that size, ranked on the pre-specified mean difference (negative is better). Two-sided readings and the coverage conditioning follow. Values are in \texttt  {outputs/volatility\_decomposition.json}.}}{22}{table.5}\protected@file@percent }
 \newlabel{tab:voldecomp}{{S5}{22}{The volatility axis taken apart. For each designation size, the best set in the pool and the incumbent sets of that size, ranked on the pre-specified mean difference (negative is better). Two-sided readings and the coverage conditioning follow. Values are in \texttt {outputs/volatility\_decomposition.json}}{table.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {S18.1}Restoring the comparison pool on this axis}{22}{subsection.18.1}\protected@file@percent }
+\newlabel{meth:volniosh}{{S18.1}{22}{Restoring the comparison pool on this axis}{subsection.18.1}{}}
 \@writefile{lot}{\contentsline {table}{\numberline {S6}{\ignorespaces Nearest incumbent simulant and nearest compound of the non-agent pool for each agent on the volatility axis. $\Delta $ is the gap in $\log _{10}(P/\mathrm  {mmHg})$. Where the last two columns name the same compound, a simulant is the nearest of the pool; where they differ, an interferent is.}}{23}{table.6}\protected@file@percent }
 \newlabel{tab:vpairing}{{S6}{23}{Nearest incumbent simulant and nearest compound of the non-agent pool for each agent on the volatility axis. $\Delta $ is the gap in $\log _{10}(P/\mathrm {mmHg})$. Where the last two columns name the same compound, a simulant is the nearest of the pool; where they differ, an interferent is}{table.6}{}}
-\@writefile{toc}{\contentsline {subsection}{\numberline {S18.1}Restoring the comparison pool on this axis}{23}{subsection.18.1}\protected@file@percent }
-\newlabel{meth:volniosh}{{S18.1}{23}{Restoring the comparison pool on this axis}{subsection.18.1}{}}
 \gdef \LT@i {\LT@entry 
     {1}{62.9055pt}\LT@entry 
     {1}{108.43008pt}\LT@entry 
@@ -267,23 +268,24 @@
 \bibcite{liji2005}{{46}{2005}{{Li and Ji}}{{Li, and Ji}}}
 \bibcite{hazref}{{47}{2026}{{Kim et~al.}}{{Kim, Kang, Shin, Kim, Yoo, Kim, Lee, and Lee}}}
 \bibcite{group3ref}{{48}{2026}{{Shin et~al.}}{{Shin, Kang, Kim, Kim, Yoo, Jang, Kim, Anslyn, and Lee}}}
-\bibcite{mantel1967}{{49}{1967}{{Mantel}}{{}}}
-\bibcite{webb2025}{{50}{2025}{{Webb et~al.}}{{Webb, Coulon, and Temple}}}
-\bibcite{nrc2003standoff}{{51}{2003}{{National Research Council}}{{}}}
-\bibcite{top082196}{{52}{2022}{{US Army Test and Evaluation Command}}{{}}}
-\bibcite{top082188}{{53}{2019}{{US Army Test and Evaluation Command}}{{}}}
-\bibcite{astmf2588}{{54}{2020}{{ASTM International}}{{}}}
-\bibcite{nrc1997mist}{{55}{1997}{{National Research Council}}{{}}}
-\bibcite{niosh2002simulant}{{56}{2002}{{National Institute for Occupational Safety and Health}}{{}}}
-\bibcite{davidson2020}{{57}{2020}{{Davidson et~al.}}{{Davidson, Dixon, Williams, Kilper, Lim, Martino, Rhodes, Hulet, Miles, Samuels, Emanuel, and Miklos}}}
-\bibcite{lee2016lewisite}{{58}{2016}{{Lee et~al.}}{{Lee, Lee, and Hong}}}
-\bibcite{domingo2016}{{59}{2016}{{Domingo et~al.}}{{Domingo, R{\'i}os-Guti{\'e}rrez, and P{\'e}rez}}}
-\bibcite{epapprtv2006}{{60}{2006}{{U.S. Environmental Protection Agency}}{{}}}
-\bibcite{bajgar2004}{{61}{2004}{{Bajgar}}{{}}}
-\bibcite{thiermann2013}{{62}{2013}{{Thiermann et~al.}}{{Thiermann, Worek, and Kehe}}}
-\bibcite{worek2020}{{63}{2020}{{Worek et~al.}}{{Worek, Thiermann, and Wille}}}
-\bibcite{benigni2008}{{64}{2008}{{BENIGNI and BOSSA}}{{BENIGNI, and BOSSA}}}
-\bibcite{enoch2011}{{65}{2011}{{Enoch et~al.}}{{Enoch, Ellison, Schultz, and Cronin}}}
+\bibcite{luo2001}{{49}{2001}{{Luo et~al.}}{{Luo, Cui, and Rigg}}}
+\bibcite{mantel1967}{{50}{1967}{{Mantel}}{{}}}
+\bibcite{webb2025}{{51}{2025}{{Webb et~al.}}{{Webb, Coulon, and Temple}}}
+\bibcite{nrc2003standoff}{{52}{2003}{{National Research Council}}{{}}}
+\bibcite{top082196}{{53}{2022}{{US Army Test and Evaluation Command}}{{}}}
+\bibcite{top082188}{{54}{2019}{{US Army Test and Evaluation Command}}{{}}}
+\bibcite{astmf2588}{{55}{2020}{{ASTM International}}{{}}}
+\bibcite{nrc1997mist}{{56}{1997}{{National Research Council}}{{}}}
+\bibcite{niosh2002simulant}{{57}{2002}{{National Institute for Occupational Safety and Health}}{{}}}
+\bibcite{davidson2020}{{58}{2020}{{Davidson et~al.}}{{Davidson, Dixon, Williams, Kilper, Lim, Martino, Rhodes, Hulet, Miles, Samuels, Emanuel, and Miklos}}}
+\bibcite{lee2016lewisite}{{59}{2016}{{Lee et~al.}}{{Lee, Lee, and Hong}}}
+\bibcite{domingo2016}{{60}{2016}{{Domingo et~al.}}{{Domingo, R{\'i}os-Guti{\'e}rrez, and P{\'e}rez}}}
+\bibcite{epapprtv2006}{{61}{2006}{{U.S. Environmental Protection Agency}}{{}}}
+\bibcite{bajgar2004}{{62}{2004}{{Bajgar}}{{}}}
+\bibcite{thiermann2013}{{63}{2013}{{Thiermann et~al.}}{{Thiermann, Worek, and Kehe}}}
+\bibcite{worek2020}{{64}{2020}{{Worek et~al.}}{{Worek, Thiermann, and Wille}}}
+\bibcite{benigni2008}{{65}{2008}{{BENIGNI and BOSSA}}{{BENIGNI, and BOSSA}}}
+\bibcite{enoch2011}{{66}{2011}{{Enoch et~al.}}{{Enoch, Ellison, Schultz, and Cronin}}}
 \@writefile{lof}{\contentsline {figure}{\numberline {S5}{\ignorespaces Fidelity and safety are not monotonically associated. (a) Electronic-space distance to the nearest authentic agent against measured AEGL-3 for the 207 candidates carrying both axes; crosses are compounds excluded by the structural filter. The upper dashed line is the measured AEGL-3 of dichloromethane, the incumbent simulant; the dotted line is one order of magnitude below it, and the eight circled compounds are those that clear the lower bar while also falling in the most faithful quartile. They are numbered and named alphabetically at the top left; the fidelity ordering an earlier version used here is withdrawn (Section~\ref {meth:h1stab}), and the number beside a point carries no ranking. The shaded quadrant, faithful and safe at the incumbent's own bar, is empty as drawn; Section~\ref {meth:h1stab} reports that it is not empty in 0.545 of the method-error draws. (b) The filter applied to the twenty-eight-compound set: nine of eleven authentic agents are Tier~A and phosgene Tier~B, there are no false alerts among the interferents, and DMMP is Tier~C.}}{56}{figure.5}\protected@file@percent }
 \newlabel{fig:h1}{{S5}{56}{Fidelity and safety are not monotonically associated. (a) Electronic-space distance to the nearest authentic agent against measured AEGL-3 for the 207 candidates carrying both axes; crosses are compounds excluded by the structural filter. The upper dashed line is the measured AEGL-3 of dichloromethane, the incumbent simulant; the dotted line is one order of magnitude below it, and the eight circled compounds are those that clear the lower bar while also falling in the most faithful quartile. They are numbered and named alphabetically at the top left; the fidelity ordering an earlier version used here is withdrawn (Section~\ref {meth:h1stab}), and the number beside a point carries no ranking. The shaded quadrant, faithful and safe at the incumbent's own bar, is empty as drawn; Section~\ref {meth:h1stab} reports that it is not empty in 0.545 of the method-error draws. (b) The filter applied to the twenty-eight-compound set: nine of eleven authentic agents are Tier~A and phosgene Tier~B, there are no false alerts among the interferents, and DMMP is Tier~C}{figure.5}{}}
 \gdef \@abspage@last{56}

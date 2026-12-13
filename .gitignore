@@ -35,3 +35,12 @@ sources/GATE8_*.md
 sources/T1_*.md
 sources/T2_*.md
 sources/NOTE_*.md
+
+# 2026-12-13. review/ 는 투고 전략·패널 기록·제3자 편집 통신을 담는다.
+# 이 저장소는 원고 Data availability 가 URL 로 인용하는 공개 예치물이므로
+# 여기에 두지 않는다 (19차 패널: ED-J1·ED-J2·EX-3 가 각각 Critical).
+review/
+
+# 2026-12-13. 작업 전달용 패치는 예치물이 아니다.
+# 패치에는 수정 전 저자 블록(공저자 연락처)이 남아 B0d 검사가 걸린다.
+*.patch

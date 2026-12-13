@@ -43,7 +43,10 @@ NUMTOK = re.compile(r'(?<![\d.A-Za-z\\])\d(?:[\d,]|\\,)*(?:\.\d+)?')
 # (오프셋이 어긋나면 덮임 판정이 틀어지므로 길이를 보존한다).
 IDENT = [
     r'TOP\s*\d+-\d+-\d+[A-Z0-9]*',        # 시험절차 번호
-    r'acs-submission-\d+',                  # 예치 태그 이름
+    # 2026-12-13. 예치 태그 접두사 변경 (acs-submission- -> simulant-deposit-).
+    # 구판도 남겨 둔다: archive/ 동결본과 과거 커밋을 읽을 때 필요하다.
+    r'simulant-deposit-\d+',               # 예치 태그 이름 (현행)
+    r'acs-submission-\d+',                  # 예치 태그 이름 (구판)
     r'quotations\\?_\d+\.csv',               # 인용 대장 파일명
     r'CIEDE\d+',                            # 색차식 이름
     r'_\{\d+\}',                            # 수식 첨자 (\Delta E_{00})

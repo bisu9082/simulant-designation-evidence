@@ -1,4 +1,6 @@
-% simulant — Analytical Chemistry (ACS) 투고본
+% simulant — Journal of Chemical Information and Modeling (ACS) 투고본
+% 2026-12-13 JCIM 전환. Article 에 분량 규정 없음 (저자지침 실측).
+% 제목 12단어 이하 · 초록 3~4문장 · Data Availability Statement 필수.
 %
 % 2026-11-08. 저널 전환. JHM 에서 Analytical Chemistry 로 옮겼다. 사유는
 % sources/NOTE_EditorGate_Step5_20261108.md 와 그 뒤의 스코프 조사다. JHM
@@ -117,8 +119,8 @@
 % 내지 않으면 둘 다 피할 수 없고, 3.5 절은 자기 실험실 어레이 재분석이다.
 % 범주 조항은 못 고치고 분량은 고칠 수 있으므로 Article 로 간다.
 % 분량: ACS 셈법 9.86면 -> 8면. 공시는 버리지 않고 SI 로 위치만 옮긴다.
-\title{What Chemical Warfare Agent Simulants Are Validated For, and What
-Descriptor Comparisons Can Decide}
+\title{Auditing Descriptor Proximity across Analyst Degrees of Freedom:
+Chemical Warfare Agent Simulants}
 
 % 2026-11-01 Ku 지시 저자 구성. 공동1저자 해제(Ku 단독), Jeongyun Kim 과
 % Miae Kim 이 2·3저자, Doo-Hee Lee 4저자(교신 해제), Jin Yoo 5저자,
@@ -128,7 +130,10 @@ Descriptor Comparisons Can Decide}
 % Jang)·6(Jin Yoo) 을 공동교신으로 한다. achemso 는 \email 이 붙은 저자를
 % 교신으로 표시하므로 두 사람에게만 붙였다. 나머지 네 명의 주소는 위
 % 방침대로 여기 두지 않는다.
-\author{Ku Kang}
+\author{Jin Yoo}
+\affiliation[CBDRI]{Chemical, Biological, Radiological and Nuclear (CBRN) Defense
+Research Institute, Ministry of National Defense, Seoul, Republic of Korea}
+\author{Yoon Jeong Jang}
 \affiliation[CBDRI]{Chemical, Biological, Radiological and Nuclear (CBRN) Defense
 Research Institute, Ministry of National Defense, Seoul, Republic of Korea}
 \author{Jeongyun Kim}
@@ -140,26 +145,23 @@ Research Institute, Ministry of National Defense, Seoul, Republic of Korea}
 \author{Doo-Hee Lee}
 \affiliation[KMA]{Department of Civil Engineering and Environmental Sciences,
 Korea Military Academy, Seoul 01805, Republic of Korea}
-\author{Yoon Jeong Jang}
+\author{Ku Kang}
 \affiliation[CBDRI]{Chemical, Biological, Radiological and Nuclear (CBRN) Defense
 Research Institute, Ministry of National Defense, Seoul, Republic of Korea}
-\email{yjjangchem@korea.kr}
-\author{Jin Yoo}
-\affiliation[CBDRI]{Chemical, Biological, Radiological and Nuclear (CBRN) Defense
-Research Institute, Ministry of National Defense, Seoul, Republic of Korea}
-\email{tysonyj@snu.ac.kr}
+\email{bisu9082@gmail.com}
 
 % ORCID (제출 시스템 입력용):
-%   Ku Kang          0000-0001-8739-218X
+%   Jin Yoo          0000-0002-7738-8424
+%   Yoon Jeong Jang  0000-0002-5625-2528
 %   Jeongyun Kim     0009-0004-1377-8572
 %   Miae Kim         없음 (2026-10-24 Ku 확인, 추적 종료)
 %   Doo-Hee Lee      0000-0002-5116-2064
-%   Yoon Jeong Jang  0000-0002-5625-2528
-%   Jin Yoo          0000-0002-7738-8424
+%   Ku Kang          0000-0001-8739-218X (교신, 2026-12-13 Ku 지시로 단독)
 
 
-\keywords{chemical warfare agent simulant, descriptor space, DMMP,
-exact permutation test, acute exposure guideline level, dual-use}
+\keywords{chemical warfare agent simulant, chemical similarity, descriptor
+space, read-across, applicability domain, exact permutation test, acute
+exposure guideline level}
 
 \begin{document}
 
@@ -176,27 +178,27 @@ exact permutation test, acute exposure guideline level, dual-use}
 
 \begin{abstract}
 \noindent
-Chemical warfare agent detection is developed almost entirely on simulants,
-compounds accepted as agent-like and safe. We asked what that rests on. None of the three carries a public designation validating a detection response
-against an agent's: one is designated for filter breakthrough, one in a training
-patent fixing a volatility window and a detector response, the third not at all,
-and we did not read the Army's selection procedure, which bounds the claim.
-Exact permutation over every designation tested whether the three sit closer to
-eleven agents than other non-agents, in structural and GFN2-xTB electronic
-spaces; a colorimetric array tested the premise separately. On a
-thirty-five-compound panel nothing matches and nothing is significant; a
-twenty-eight-compound panel omitting seven yields three matches and a nominal structural $p$ of 0.028 that no
-correction of the family we ran leaves significant and rises to 0.360, with no
-match, once the ten further compounds our own source lists rejoin the pool. Moving labels moves the answer both ways: 0.630
-becomes 0.745 or 0.00075 depending on how many. Volatility, the criterion's
-own axis, returns the one value surviving its registered correction
-($p = 0.0206$, smaller panel only), but it tracks coverage rather than
-closeness, and restoring
-the three measured ones moves it to 0.132 and reverses its sign. The corrective
-is a declaration, not a replacement compound: name the measurement, fix pool,
-panel, space, statistic, designated set, weighting and the
-redundant-coordinate rule, declare conformer treatment, and stay conditional on
-which compounds count.
+Chemical similarity is routinely asked to license the transfer of a measurement
+from a stand-in to the target it resembles, but the warrant is seldom written
+down, so we audited a case where it is: on the documents we could read, none of
+the three simulants that chemical warfare agent detection is built on carries a
+public designation validating a detection response against an agent's. Exact
+permutation over every designation of a thirty-five-compound and a
+twenty-eight-compound panel, in structural and GFN2-xTB electronic descriptor
+spaces and with a colorimetric array testing the premise separately, matches
+nothing on the larger panel and on the smaller returns three matches and a
+nominal structural $p$ of 0.028 that no
+correction of the family we ran leaves significant. Readmitting the ten further
+compounds our own source lists takes it to 0.360, with no
+match, and relabelling moves the remaining tests in either direction, as far as
+significance, while restoring three measured volatilities moves them out of
+it. The verdict
+therefore follows from undeclared analyst choices rather than from the
+compounds, which does not invalidate existing simulant work but makes it
+conditional, and the corrective is a declaration rather than a replacement
+compound: name the measurement, fix pool, panel, space, statistic, designated
+set, weighting and the redundant-coordinate rule, declare conformer treatment,
+and stay conditional on which compounds count.
 \end{abstract}
 
 \section{Introduction}
@@ -286,6 +288,64 @@ release adds no structure-activity information the text does not already give.
 
 \section{Methods}
 
+\subsection{Data curation}
+\label{meth:curation}
+No measurement reported here was made for this paper. Four bodies of data enter
+the analysis, each curated under a rule fixed before it was read, and we set out
+their provenance and their limits before the axes that use them. The compound
+set is assembled from the sensing, sorbent and decontamination literature we
+surveyed; what that survey covers, and what it returned when asked for a
+designating instrument, is reported in Section~\ref{res:docs}. That pool is a
+record of practice rather than a register, so Section~\ref{meth:panels} states
+which compounds are classed as simulants and which as interferents, and
+Section~\ref{res:panels} measures what the classification costs. Acute toxicity is parsed from the agency's own compiled table
+\cite{epaaegl2018} rather than from a secondary compilation, with the source document deposited and every value traceable to the
+row it was read from; the parse, the duration cell it reads and the attrition
+from listed entries to usable records are given in Supporting Information
+Section~\ref{S-meth:aegl}. Vapour pressure is taken under the three-tier
+preference of Section~\ref{meth:vol}, each value carrying its tier and its
+source. The colorimetric response is taken from earlier work in this laboratory,
+and Section~\ref{meth:array} states the properties of that deposit which bound
+what can be claimed from it, including that its raw colour data are not in the
+deposit, so the colour-difference conversion cannot be reproduced from what we
+publish.
+
+These curation rules are not the analysis choices of
+Section~\ref{meth:panels}. The rules here were fixed before the data were read
+and are not revisited; the panel, space, statistic, comparison pool, weighting
+and designation set were not fixed in advance, which that section states and
+this paper catalogues. Exclusions follow rules declared in advance rather than
+inspection of the result. A compound with no published toxicity value is recorded as missing, with
+the reason, and is never imputed. The electronic-descriptor exclusions ask one
+question, whether the descriptor is defined for that species at all, and
+Supporting Information Section~\ref{S-meth:decoupling} gives the rules, the
+records each removes, and what the reported association becomes when every
+excluded record is retained instead. Redundant coordinates are dropped by the
+correlation and exact-dependence filters of Section~\ref{meth:descriptors},
+which are functions of the column set and of the column order they are handed,
+not of the outcome.
+
+One curation decision has no counterpart on the axis this paper is about, and
+saying so is part of the result. The toxicity model of Section~\ref{meth:tox}
+carries an applicability domain: a $k$-nearest-neighbour distance bound outside
+which a prediction is not reported, which is the standard construction for
+bounding a structure--activity model \cite{sheridan2004,netzeva2005,roy2015}
+and the one we have used to bound predictions in a hazard-prioritisation
+screen \cite{dbpcarto}.
+A domain of that kind is one of the elements such a model is asked to state,
+alongside a defined endpoint, an unambiguous algorithm, measures of fit and of
+predictivity on compounds held out, and a mechanistic reading where one is
+available \cite{gramatica2007,tropsha2010}; Section~\ref{meth:tox} and
+Supporting Information Section~\ref{S-sec:qsar} give the others for the model
+used here. The resemblance claim audited here carries no such bound, and not because we
+declined to draw one. No space, no distance and no threshold is declared at
+which proximity to an agent is held to license a measurement made on a stand-in,
+so there is no quantity for a domain to be drawn around. That absence is what
+the declaration set out in Section~\ref{sec:conclusions} is meant to supply, and
+it is why the curation above is reported at this length: where the warrant is
+undeclared, the only thing that can be audited is the data and the rules applied
+to it.
+
 \subsection{Compound set and the two panels}
 \label{meth:panels}
 Eleven authentic agents are common to both panels: sarin GB, soman GD, tabun GA,
@@ -336,6 +396,7 @@ Table~\ref{S-tab:si-ascl3} and the relabelling null in
 Table~\ref{S-tab:premisenull}.
 
 \subsection{Descriptors and descriptor spaces}
+\label{meth:descriptors}
 Structural and physicochemical descriptors (51 after excluding run metadata)
 were computed with RDKit \cite{rdkit} from canonical SMILES; electronic
 descriptors with GFN2-xTB \cite{bannwarth2019} in the gas phase, since
@@ -393,8 +454,8 @@ The premise that descriptor proximity tracks instrument response is tested
 against a twenty-nine-component colorimetric array reported in earlier work
 from this laboratory \cite{hazref,multiplexref,group3ref}. Six of the
 twenty-nine are not chromogenic dyes, which is why we count components rather
-than dyes. Colour difference is the CIEDE2000 value $\Delta E_{00}$ against the
-zero-concentration image of the same component in the same channel, recorded in
+than dyes. Colour difference is the CIEDE2000 value \cite{luo2001}
+$\Delta E_{00}$ against the zero-concentration image of the same component in the same channel, recorded in
 two imaging channels, ultraviolet-excited emission and reflectance, at solution
 concentrations of 10, 50, 100 and 500~$\mu$M delivered in acetonitrile. Of the
 three compound sets in that work, two supply the twelve compounds shared with
@@ -409,10 +470,16 @@ which holds no repeat exposures and no repeated blank images. Each pattern
 is normalised to unit length before any cosine is taken, so only its shape
 enters the distance and response magnitude is discarded. And
 the raw colour data are not in the deposit, nor do the source reports record
-plate layout, imaging order or illumination in a form we could carry over, so
-the CIEDE2000 conversion is not reproducible from what we publish, and a
+plate layout, imaging order or illumination in a form we could carry over, so the CIEDE2000 conversion is not reproducible from what we publish, and a
 position artefact ordering the four concentrations would not be separable from
-a chemical one.
+a chemical one. Nothing in that layer is withheld. The colour-difference
+matrices every number here is computed from are deposited with the analysis, so
+a reader reproduces those numbers without the images; what is absent sits with
+the earlier reports that produced the images, which did not record the
+acquisition metadata the conversion would need. What we draw from this array
+are distances between normalised patterns rather than claims about the
+conversion, and we state the limit the absent layer imposes rather than treat
+the array as a measurement this paper controls.
 Supporting Information Section~\ref{S-meth:deltaE} gives the array component by
 component, the share of the response that falls below the threshold at which a
 colour difference is ordinarily held to be perceptible, and a single
@@ -421,10 +488,11 @@ definition.
 
 \subsection{The toxicity axis and the model tested against it}
 \label{meth:tox}
-Acute toxicity is taken as $\log_{10}$ of the ten-minute AEGL-3 value. The
+Acute toxicity is taken as $\log_{10}$ of the ten-minute AEGL-3 value, parsed
+from the agency's compiled table \cite{epaaegl2018}. The
 model tested against it is a random forest on 37 RDKit descriptors, with five
-random seeds, five-fold cross-validation and 10\,000 bootstrap resamples for
-intervals. Twenty military agents were identified by registry number and held
+random seeds, five-fold cross-validation and 10\,000 bootstrap resamples
+\cite{efron1986} for intervals. Twenty military agents were identified by registry number and held
 out of training entirely, leaving 230 compounds to train on; the applicability
 domain is the mean distance to the five nearest training compounds in
 standardised descriptor space, bounded at the 95th percentile of the training
@@ -456,7 +524,19 @@ one-sided; the choice is consequential, and Supporting Information
 Section~\ref{S-res:paneldetail} gives both two-sided conventions, under one of
 which the structural value sits outside a conventional threshold. This is the
 first of the analyst choices catalogued in Section~\ref{res:panels} and the only
-one with a defensible default.
+one with a defensible default. Holding an evaluation regime fixed and varying
+only the representation is the usual way to read a comparison of this kind, and
+is the design we have used elsewhere to benchmark selectivity prediction
+\cite{kim2026tas2r}; here the representation is held and the regime is what
+varies.
+
+What the design can detect follows from the same enumeration. Sensitivity depends on the
+threshold applied: against a nominal 0.05 the test reaches that threshold once
+the incumbents are moved 0.24 typical separations closer, against an observed
+median deficit of 0.493, but correcting across the eighteen tests raises the
+detectable effect to 0.72, above that deficit and above the deficit of eight of
+the eleven agents, so at the corrected threshold the design has no power against
+an effect of this size (Supporting Information Section~\ref{S-res:mde}).
 
 How the comparison pool is rebuilt under each relabelling is a further choice,
 and the one we were slowest to declare: we take it to be every non-agent the
@@ -488,7 +568,7 @@ statement about proximity in this descriptor space and nothing further.
 \subsection{Reproducibility}
 \label{res:repro}
 Every analysis is deterministic given its script's own recorded seed; there is
-no global default. The designation and Mantel permutation tests are
+no global default. The designation and Mantel \cite{mantel1967} permutation tests are
 exhaustive. The sampled analyses run at between
 1000 and 20000 draws each; Supporting Information
 Section~\ref{S-meth:sampling} names them with their draw counts and the pinned
@@ -616,8 +696,8 @@ constructions.}
 \label{res:panels}
 
 On the thirty-five-compound panel, no authentic agent has a valid match to an
-incumbent simulant. The mechanism is panel composition rather than chemistry,
-and it is not the one our earlier version reported: the compounds did not become
+incumbent simulant. The mechanism is panel composition rather than chemistry:
+the compounds did not become
 less faithful, but diisopropyl fluorophosphate is present and is nearer to
 sarin, soman and cyclosarin than DMMP is, and the criterion requires a simulant
 to be nearer than every compound not designated one (Figure~\ref{fig:main}a).
@@ -655,8 +735,8 @@ nobody in this literature makes.
 
 How many labels are moved decides the direction, and not monotonically. Classing
 dichlorvos and malathion as simulants and changing nothing else makes the result
-worse, not better: the smallest Benjamini--Hochberg value over the same eighteen
-tests moves from 0.630 to 0.745. Classing all seven of the undesignated
+worse, not better: the smallest Benjamini--Hochberg value \cite{benjamini1995} over the same
+eighteen tests moves from 0.630 to 0.745. Classing all seven of the undesignated
 organophosphorus and literature compounds as simulants gives a smallest nominal
 value of 0.00006 and a corrected 0.00075, the only one of the four
 configurations in Supporting Information Table~\ref{S-tab:family} that survives
@@ -713,11 +793,12 @@ barrier measurement, in the Man-in-Simulant Test assessment that also
 designates DMMP: declaring diisopropyl methylphosphonate a simulant and
 re-enumerating over the four leaves soman and cyclosarin matched, taking the
 pre-specified mean difference to $p = 0.207$, and that is what the declaration
-costs rather than a result we adopt. An earlier version of this analysis added
-only four of the ten, because it matched the list against our panel by
-abbreviation, and the abbreviation DCP denotes 2,4-dichlorophenol there and
-diethyl chlorophosphate here; the values it reported are withdrawn and recorded
-in the Supporting Information. We report the
+costs rather than a result we adopt. Matching that list against our panel by
+abbreviation admits only four of the ten, because the abbreviation DCP denotes
+2,4-dichlorophenol there and diethyl chlorophosphate here. Values computed that
+way are carried by the tagged releases in this paper's deposit; they are
+superseded by the figures above, and the Supporting Information lists them as
+withdrawn. We report the
 extension rather than adopt it. Among the descriptor spaces it reaches the
 structural one only, because the electronic coordinates would need the
 semi-empirical binary whose version we did not record
@@ -735,10 +816,11 @@ simulant as a multiple of that space's typical nearest-neighbour separation,
 and Figure~\ref{fig:main}d the permutation null behind the nominal value. Sarin
 (1.187), soman (1.446) and cyclosarin (1.594) are matched, all three by DMMP;
 tabun at 2.004 and VX at 3.057 are not. Tabun misses the threshold of 2 by
-0.004, and we flag that rather than report the count as firm: an earlier version
-of this analysis, which retained a structural coordinate that is an exact
-function of two others, put tabun at 1.9948 and counted four matches instead of
-three. A count that moves when a redundant coordinate is removed should be read
+0.004, and we flag that rather than report the count as firm: before the
+exact-dependence filter removed a structural coordinate that is an exact
+function of two others, the same comparison
+put tabun at 1.9948 and counted four matches instead of
+three, a reading now superseded. A count that moves when a redundant coordinate is removed should be read
 as marginal.
 
 The count is stable but not invariant. In the merged space the matched set runs
@@ -885,8 +967,9 @@ to matter being tabun (Supporting Information Section~\ref{S-disc:detail}). What
 the larger panel supplies is diisopropyl fluorophosphate. A designation defended
 by a comparison that excludes the alternatives is not defended.
 
-An earlier version built a thesis on the contrast between the
-twenty-eight-compound structural cell and the electronic space. We withdraw it:
+The contrast between the
+twenty-eight-compound structural cell and the electronic space will not carry a
+thesis:
 the cell does not survive its own family ($q = 0.163$), it sits at the 22.4th
 percentile of 2000 arbitrary three-descriptor slices of the same block, and
 rebuilding the electronic space at the density-functional level moves it from
@@ -898,6 +981,24 @@ primary panel we can establish neither that the incumbent simulants are closer
 to the agents than compounds drawn at random nor the opposite; what we can
 establish is that the compounds which would make the comparison informative were
 not in it.
+
+The inference audited here is a read-across. Read-across fills a gap for one
+substance from measured values on neighbours judged similar, and the practice
+carries an apparatus: grouping rules and optimisation for substance classes
+that resist conventional descriptors \cite{varsou2021}, consensus models that
+pair similarity-based prediction with quantitative structure-activity models
+over several end points \cite{nursyafi2026}, and curated public resources
+through which the neighbours and their measured values are retrieved
+\cite{lowe2021}. What separates simulant selection from those cases is not the
+chemistry but the end point. A read-across names the end point it transfers,
+and the apparatus is built around that naming: the domain of applicability is
+defined with respect to it and the prediction is reported with respect to it.
+The designations we read name no end point of that kind. A compound chosen
+because it breaks through a carbon bed like sarin carries a transfer warrant for
+breakthrough and none for a detector response, and nothing in the record turns
+the one into the other. What we propose is the discipline read-across already
+applies, asked of a practice that has not been treated as read-across: name the
+end point, name the neighbours, name the distance and name the bound.
 
 The volatility axis separates the two halves of that statement. It is the only
 one of the axes tested on which a nominal value survives its own correction,
@@ -962,13 +1063,9 @@ Section~\ref{S-disc:detail}).
 \paragraph{Limitations.} The documentary findings of Section~\ref{res:docs} rest
 on public sources, and the scope of that search is stated there: the claim is
 that no public instrument designates these three compounds for the use the
-sensor literature makes of them, not that none does. Sensitivity depends on the
-threshold applied: against a nominal 0.05 the test reaches that threshold once
-the incumbents are moved 0.24 typical separations closer, against an observed
-median deficit of 0.493, but correcting across the eighteen tests raises the
-detectable effect to 0.72, above that deficit and above the deficit of eight of
-the eleven agents, so at the corrected threshold the design has no power against
-an effect of this size (Supporting Information Section~\ref{S-res:mde}). The
+sensor literature makes of them, not that none does. The design's detectable effect, given in
+Section~\ref{sec:perm}, lies above that deficit once the eighteen tests are
+corrected. The
 nine shape coordinates are algebraic functions
 of three principal moments, a dependence the correlation filter misses; dropping
 the seven derived ones takes the twenty-eight-compound valid-match count from
@@ -1063,13 +1160,14 @@ edited all content and take responsibility for it.
 % 검사 A-tag 가 acs-submission-* 이 아닌 태그를 적으면 실패시킨다.
 \begingroup\sloppy
 Descriptor tables, parsed AEGL values with sources, permutation distributions,
-candidate tables, the EPA source document every toxicity value was parsed from,
-the quotation ledger with verification dates and routes
+candidate tables, the EPA source document every toxicity value was parsed
+from, the colour-difference matrices the array analysis reads
+(\texttt{deltaE/}), the quotation ledger with verification dates and routes
 (\texttt{sources/quotations\_20261116.csv}), and all analysis and figure
 scripts are in a public repository at
 \url{https://github.com/bisu9082/simulant-designation-evidence}, and are also
 provided with this article; the release tagged for this submission is the one
-named \texttt{acs-submission-20261112}.
+named \texttt{simulant-deposit-20261213}.
 The descriptor cache is checked against the
 code: \texttt{build\_descriptors.py --verify} rebuilds the fifty-three columns
 RDKit can regenerate, halts if any fails or if any column outside the declared

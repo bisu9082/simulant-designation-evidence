@@ -2,12 +2,13 @@
 
 Analysis code, descriptor tables and permutation results for:
 
-> **What Chemical Warfare Agent Simulants Are Validated For, and What
-> Descriptor Comparisons Can Decide**
-> Ku Kang, Jeongyun Kim, Miae Kim, Doo-Hee Lee, Jin Yoo, Yoon Jeong Jang.
+> **Auditing Descriptor Proximity across Analyst Degrees of Freedom:
+> Chemical Warfare Agent Simulants**
+> Jin Yoo, Yoon Jeong Jang, Jeongyun Kim, Miae Kim, Doo-Hee Lee, Ku Kang.
 > CBRN Defense Research Institute, Ministry of National Defense, Republic of Korea.
-> Submitted to Analytical Chemistry (ACS) as an Article; deposit tagged
-> `acs-submission-20261112`.
+> Submitted to the Journal of Chemical Information and Modeling (ACS) as an
+> Article; deposit tagged
+> `simulant-deposit-20261213`.
 
 A designation says one compound stands in for another, which is a claim about a
 nearest neighbour. The paper counts how often this array supplies one: in 13 of

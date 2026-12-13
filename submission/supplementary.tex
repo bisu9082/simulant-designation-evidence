@@ -20,7 +20,7 @@
 \bibliographystyle{achemso}
 
 \title{Supporting Information\\[4pt]
-\large What Chemical Warfare Agent Simulants Are Validated For, and What Descriptor Comparisons Can Decide}
+\large Auditing Descriptor Proximity across Analyst Degrees of Freedom: Chemical Warfare Agent Simulants}
 \author{Ku Kang \and Jeongyun Kim \and Miae Kim \and Doo-Hee Lee
   \and Yoon Jeong Jang \and Jin Yoo}
 \date{}
@@ -106,10 +106,7 @@ thousands separator appears; twenty-five are read from a table cell and nine
 from a footnote, and 33 of the 34 are covered by the comparison against the
 training set. We report the coverage of this check
 and not only its pass rate, because a validation sample that excludes the failure
-mode it is meant to detect establishes nothing. An earlier version of this check
-compared in one direction only, over the entries that reached the training set,
-and restricted the thousands-separator count to the table-cell path. Both
-restrictions removed the failure mode from the sample: the positional reader
+mode it is meant to detect establishes nothing. A narrower form of this check compares in one direction only, over the entries that reached the training set, and restricts the thousands-separator count to the table-cell path. Both restrictions remove the failure mode from the sample: the positional reader
 carried one record-boundary fault, assigning a neighbouring compound's value to
 ricin, and ricin does not resolve to a structure, so no one-directional
 comparison could have seen it. The fault is corrected, the comparison is now
@@ -335,15 +332,13 @@ nearest-simulant bootstrap at 1000, the premise null at 10000 relabellings in
 the cells too large to enumerate, the reversal audit at 10000 draws over five
 embedding seeds, the Mantel simulation at 2000 draws for the power grid with
 a separate 20000-draw run for the type-I check, and the fidelity-axis method
-error at 4000 residual draws. We give no total, because an earlier version gave
-two different ones in two places; the list above is the inventory.
+error at 4000 residual draws. We give no total; the list above is the inventory.
 
 Each script records its own seed and there is no global default. Two values
 account for all but three of the scripts that draw: 0xC0DE, which is 49374 in
 decimal and appears in both forms across the code, in twelve of them, and 42 in
 six. The exceptions are the reversal audit, which uses five embedding seeds, the
-extended colorimetric run, and one figure script. An earlier version of this
-paragraph named 42 as the default, which it is not.
+extended colorimetric run, and one figure script. 
 
 \paragraph{The consistency harness.} Every number this paper prints is checked
 against the deposit that produced it by a script in the repository,
@@ -374,9 +369,7 @@ also covers a parallel version of this work, and those are reported as skipped
 rather than passed so that a guard cannot be disabled by rewriting the sentence
 it watches. The tally of each category is deposited with the run rather than
 printed here, because it changes whenever a case is added. The test counts only substantive
-failures, not the workflow guards that fire on any edit, because an earlier
-version of the test counted those and so reported an error as caught whenever a
-file had merely been touched.
+failures, not the workflow guards that fire on any edit, because counting those would report an error as caught whenever a file had merely been touched.
 
 The pinned versions are these. Numerical work used NumPy 2.5.3
 \cite{numpy2020}, SciPy 1.18.1 \cite{scipy2020}, pandas 3.0.5
@@ -514,8 +507,7 @@ the dipole moment as the electronic space, and report $\omega$ and the condensed
 Fukui index in Table~\ref{tab:plocal} without admitting them to
 any distance.
 
-Two conventions for the hardness $\eta$ circulate, and we used one while an
-earlier version of this section cited the other. The absolute hardness of Parr
+Two conventions for the hardness $\eta$ circulate. The absolute hardness of Parr
 and Pearson is half the gap between the ionisation energy and the electron
 affinity, which under Koopmans' theorem is half the orbital gap, and that is the
 quantity above. The electrophilicity index of Parr, Szentp\'aly and Liu
@@ -1056,10 +1048,7 @@ statistics applied to the three descriptor spaces form one family of eighteen
 tests on the same descriptor table, and we report the whole family rather than a
 selection from it, so the Benjamini-Hochberg procedure \cite{benjamini1995} is
 applied across those eighteen and the smallest adjusted value is given in
-Table~\ref{tab:ablation}. An earlier version of this work reported one nominal
-value per space and declined to correct, on the ground that the spaces were
-separate analyses. That ground fails once the statistic is also chosen by the
-analyst, and we treat the earlier position as an error rather than a convention.
+Table~\ref{tab:ablation}. Reporting one nominal value per space and declining to correct, on the ground that the spaces are separate analyses, is a position this design cannot take: that ground fails once the statistic is also chosen by the analyst.
 
 Defining that family is itself a choice, and a paper arguing that such choices
 decide the answer cannot leave its own unexamined. We therefore report six
@@ -1154,8 +1143,8 @@ twenty-nine are not chromogenic dyes: three fluorophores, a thiol reductant and
 two carbonyl derivatising reagents. We call the array twenty-nine components
 rather than twenty-nine dyes for that reason, and the table marks which six.
 
-\input{tab_dyepanel} Colour difference
-$\Delta E$ is the CIEDE2000 difference against the zero-concentration image of
+\input{tab_dyepanel} Colour difference $\Delta E$ is the CIEDE2000 difference \cite{luo2001}
+against the zero-concentration image of
 the same component in the same channel, given per component for three compound
 sets at
 solution concentrations of 10, 50, 100 and 500~$\mu$M delivered in
@@ -1903,8 +1892,7 @@ count departs from a null built to resemble it: the three at $p=0.479$ over all
 2024 designations, and the eight at $p=0.068$ conditionally or $p=0.161$
 unconditionally. We report the lower tail for the three because the observed
 count is zero, which is the floor; the upper tail there is 1.000 by arithmetic
-and says nothing, and an earlier version of this paper quoted it as though it
-did. The lower tail carries its own limit, and it belongs here rather than in a
+and says nothing, though it can be quoted as though it did. The lower tail carries its own limit, and it belongs here rather than in a
 footnote: because zero is the smallest count attainable, $p=0.479$ is the
 smallest lower-tail value this comparison can ever return. It does not report a
 result that failed to reach significance. It reports a comparison that cannot
@@ -1935,8 +1923,7 @@ components strengthens the result rather than weakening it, from $p=0.028$ to
 $p=0.0029$ on the twenty-eight-compound panel, which leaves the two spaces
 94-fold apart in $p$ at matched dimension. What the nominal structural value is
 worth against the descriptors it was drawn from is a separate question, and
-there the answer has two parts that point in opposite directions, and an earlier
-version of this paper reported only the first. Of 2000 random three-descriptor
+there the answer has two parts that point in opposite directions, so reporting only the first would mislead. Of 2000 random three-descriptor
 subsets of that space, the observed 35-dimensional value of 0.028 sits at the
 22.4th percentile of the resulting distribution while the electronic value of
 0.275 sits at the 68.8th: the full-space value is an ordinary draw among the
@@ -2063,9 +2050,7 @@ lewisite~1, where it is 0.221. Against either nominal threshold the design can
 see an effect of the size at issue; against either corrected threshold it
 cannot, and against the larger of the two the detectable effect exceeds the
 deficit of eight of the eleven agents. The main text reports the corrected pair,
-because the eighteen tests were run and the correction is not optional. An
-earlier version of this paragraph quoted the 0.23 alone and concluded that the
-design was sensitive to effects smaller than the one at issue; that is the
+because the eighteen tests were run and the correction is not optional. Quoting the 0.23 alone would show the design sensitive to effects smaller than the one at issue; that is the
 uncorrected quarter of a four-value answer, and the quarter that favours us. The
 agent set is eleven compounds and the nearest-neighbour statistics inherit that:
 on the larger panel with eight simulants, leaving out one agent at a time moves
